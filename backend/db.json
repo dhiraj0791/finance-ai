@@ -1,0 +1,172 @@
+{
+  "user": {
+    "name": "User",
+    "email": "user@example.com",
+    "monthlyIncome": 75000
+  },
+  "expenses": [
+    {
+      "description": "Apollo Diagnostics Lab Test",
+      "amount": 2400,
+      "category": "Healthcare",
+      "date": "2026-05-26",
+      "aiSuggested": true,
+      "id": "1ae3e7cb-5759-411b-b856-40f89116acec"
+    },
+    {
+      "description": "Udemy React Development Course",
+      "amount": 450,
+      "category": "Education",
+      "date": "2026-05-25",
+      "aiSuggested": true,
+      "id": "511c4809-d7b1-4553-9dcf-ab8277aa1d9c"
+    },
+    {
+      "description": "Airtel Broadband Monthly Bill",
+      "amount": 1199,
+      "category": "Bills",
+      "date": "2026-05-27",
+      "aiSuggested": true,
+      "id": "abcb0d94-5f3f-4254-b63c-5ce8c9f22f3e"
+    },
+    {
+      "description": "Amazon Retail Shopping Inc",
+      "amount": 4500,
+      "category": "Shopping",
+      "date": "2026-05-28",
+      "aiSuggested": true,
+      "id": "7c6853f3-8ae0-4b03-9b0c-4d48d1dd6de8"
+    },
+    {
+      "description": "Swiggy Online Food Delivery",
+      "amount": 650,
+      "category": "Food",
+      "date": "2026-05-30",
+      "aiSuggested": true,
+      "id": "582cf80e-694e-497b-9083-8a649c46b23e"
+    },
+    {
+      "description": "Ola Cabs Ride to Metro",
+      "amount": 320,
+      "category": "Transport",
+      "date": "2026-05-29",
+      "aiSuggested": true,
+      "id": "839b4d2f-dc86-4976-8f61-9de2e55d6d37"
+    },
+    {
+      "description": "cloths",
+      "amount": 1000,
+      "category": "Shopping",
+      "date": "2026-05-30",
+      "aiSuggested": false,
+      "id": "d8ec2670-8a09-4543-956a-2a01fd57695c"
+    },
+    {
+      "description": "1000",
+      "amount": 1000,
+      "category": "Loan EMI",
+      "date": "2026-05-30",
+      "aiSuggested": false,
+      "id": "93ab7169-54a3-4f02-b1b6-df28a0bc6000"
+    },
+    {
+      "description": "shopping",
+      "amount": 1000,
+      "category": "Shopping",
+      "date": "2026-05-14",
+      "aiSuggested": false,
+      "id": "933e9daa-7952-4244-b7ee-2cd34dc34cd9"
+    },
+    {
+      "id": "1",
+      "description": "BigBasket groceries",
+      "amount": 2547.45,
+      "category": "Groceries",
+      "date": "2026-05-01",
+      "aiSuggested": true
+    },
+    {
+      "id": "2",
+      "description": "Ola ride to office",
+      "amount": 185.5,
+      "category": "Transportation",
+      "date": "2026-05-02",
+      "aiSuggested": true
+    },
+    {
+      "id": "3",
+      "description": "Netflix subscription",
+      "amount": 649,
+      "category": "Subscriptions",
+      "date": "2026-05-01",
+      "aiSuggested": true
+    },
+    {
+      "id": "4",
+      "description": "Electricity bill payment",
+      "amount": 1832,
+      "category": "Electricity Bill",
+      "date": "2026-04-30"
+    },
+    {
+      "id": "5",
+      "description": "Gym membership",
+      "amount": 1999,
+      "category": "Entertainment",
+      "date": "2026-05-01",
+      "aiSuggested": true
+    }
+  ],
+  "categoryBudgets": [
+    {
+      "category": "Shopping",
+      "limit": 10000,
+      "remainingBudget": 8000
+    },
+    {
+      "category": "Groceries",
+      "limit": 8000,
+      "remainingBudget": 8000
+    },
+    {
+      "category": "Loan EMI",
+      "limit": 25000,
+      "remainingBudget": 24000
+    },
+    {
+      "category": "Electricity Bill",
+      "limit": 2000,
+      "remainingBudget": 2000
+    },
+    {
+      "category": "Rent",
+      "limit": 15000,
+      "remainingBudget": 15000
+    },
+    {
+      "category": "Entertainment",
+      "limit": 5000,
+      "remainingBudget": 5000
+    },
+    {
+      "category": "Subscriptions",
+      "limit": 2000,
+      "remainingBudget": 2000
+    },
+    {
+      "category": "Miscellaneous",
+      "limit": 5000,
+      "remainingBudget": 5000
+    }
+  ],
+  "categories": [
+    "Groceries",
+    "Transportation",
+    "Entertainment",
+    "Subscriptions",
+    "Rent",
+    "Healthcare",
+    "Shopping",
+    "Miscellaneous"
+  ]
+}
